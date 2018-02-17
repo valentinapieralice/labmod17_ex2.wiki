@@ -1,10 +1,11 @@
 Creare un BOX delle dimensioni volute e trasformarlo in EDIT POLY;
 ![](https://github.com/valentinapieralice/labmod17_ex2/blob/master/img/tutorial/1-.png)
-### FORO DERIVATO DA OTTAGONO:
+FORO DERIVATO DA OTTAGONO:
 aggiungere LOOP verticali(2) e orizzontali(4) che creeranno la griglia per il foro;
 creare un ottagono di dimensioni inferiore ai margini esterni della griglia creata e con lo SNAP FACE attaccarlo sulla faccia del parallelepipedo; 
 unirlo ad esso con il comando ATTACH. 
-[FORO DERIVATO DA ESAGONO: aggiungere LOOP verticali(3) e orizzontali(3) che creeranno la griglia per il foro; creare un esagono di dimensioni inferiore ai margini esterni della griglia creata e con lo SNAP FACE attaccarlo sulla faccia del parallelepipedo e unirlo ad esso con il comando ATTACH.]
+[FORO DERIVATO DA ESAGONO: 
+aggiungere LOOP verticali(3) e orizzontali(3) che creeranno la griglia per il foro; creare un esagono di dimensioni inferiore ai margini esterni della griglia creata e con lo SNAP FACE attaccarlo sulla faccia del parallelepipedo e unirlo ad esso con il comando ATTACH.]
 ![](https://github.com/valentinapieralice/labmod17_ex2/blob/master/img/tutorial/3-.png)
 Eliminare tutte le facce interne alla griglia e selezionando BORDER sull'ottagono e sui margini della griglia;
 con il comando BRIDGE unire tutto. 
