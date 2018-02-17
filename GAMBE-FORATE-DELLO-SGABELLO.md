@@ -12,5 +12,5 @@ https://github.com/valentinapieralice/labmod17_ex2/blob/master/img/tutorial/4-.p
 Per bucare anche l'altro lato del parallelepipedo ripetere gli stessi passaggi anche sulla faccia opposta ed eliminare le due facce ottagonali; 
 https://github.com/valentinapieralice/labmod17_ex2/blob/master/img/tutorial/5-.png
 Creati due buchi, dopo aver selezionato i 2 ottagoni con l'impostazione BORDER usare il comando BRIDGE, al fine di unirli per rendere più realistico l'oggetto. 
-https://github.com/valentinapieralice/labmod17_ex2/blob/master/img/tutorial/6-.png
+labmod17_ex2/img/tutorial/6-.png
 Aggiungere LOOP di supporto (sia all' interno che all' esterno dell'ottagono) per un profilo  più netto del foro; applicare il TURBOSMOOTH.
