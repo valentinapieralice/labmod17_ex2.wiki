@@ -14,4 +14,4 @@ Per forare anche l'altro lato del parallelepipedo ripetere gli stessi passaggi a
 ![](https://github.com/valentinapieralice/labmod17_ex2/blob/master/img/tutorial/5-.png)
 Creati due buchi, dopo aver selezionato i 2 ottagoni con l'impostazione ### BORDER, usare il comando ### BRIDGE, al fine di unirli per rendere più realistico l'oggetto. 
 ![](https://github.com/valentinapieralice/labmod17_ex2/blob/master/img/tutorial/6-.png)
-Aggiungere LOOP di supporto - ### Shift+R - (sia all' interno che all' esterno dell'ottagono) per un profilo  più netto del foro e/o, se necessario, aumentare il ### CREASE dei loops orizzontali di questo; applicare il ### TURBOSMOOTH (con 3 livelli di iterazione).
+Aggiungere ### LOOP di supporto - ### Shift+R - (sia all' interno che all' esterno dell'ottagono) per un profilo  più netto del foro e/o, se necessario, aumentare il ### CREASE dei loop orizzontali di questo; applicare il ### TURBOSMOOTH (con 3 livelli di iterazione).
